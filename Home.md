@@ -5,6 +5,11 @@ Puppet3はマイクロフォン、読み上げアプリ、通話アプリなど�
 ![action](https://s3-ap-northeast-1.amazonaws.com/puppet.dev/puppet3-wiki/action.gif)
 
 - [動作環境](動作環境)
+  - [デバイス](動作環境#デバイス)
+  - [OS対応表](動作環境#os対応表)
+  - [.Net Framework](動作環境#net-framework)
+  - [Audio Input サウンドドライバ対応表](動作環境#audio-input-サウンドドライバ対応表)
+  - [排他モード（WASAPI、ASIO）](動作環境#排他モードwasapiasio)
 - [インストール](インストール)
 - [使用方法](使用方法)
   - [プログラムの起動](使用方法#プログラムの起動)
